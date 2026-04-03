@@ -1,0 +1,103 @@
+.app-wrapper {
+  font-family: 'Inter', sans-serif;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.hero-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  color: #0f172a; /* كحلي غامق جداً */
+}
+
+/* زر I already have an account في الهيدر فقط */
+.already-account {
+  background: none;
+  border: 1px solid #cbd5e1;
+  padding: 8px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #64748b;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.cards-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+}
+
+/* تكبير الكروت وتحسين الألوان */
+.card {
+  background: white;
+  border-radius: 24px;
+  width: 480px; /* تم تكبير العرض كما طلب */
+  min-height: 600px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e2e8f0;
+}
+
+.card-header {
+  padding: 40px;
+  background-color: #1e293b; /* لون موحد وفخم للكروت */
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* تمييز بسيط في لون الأيقونة فقط بدلاً من الهيدر كامل */
+.biz-card .card-icon { color: #818cf8; }
+.pro-card .card-icon { color: #34d399; }
+
+.card-icon { font-size: 40px; }
+
+.card-body {
+  padding: 40px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: auto;
+}
+
+.feature-list li {
+  padding: 12px 0;
+  color: #475569;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 1.1rem;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 18px;
+  border-radius: 12px;
+  border: none;
+  background-color: #0f172a;
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #334155;
+  transform: translateY(-3px);
+}
