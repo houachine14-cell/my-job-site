@@ -1,103 +1,208 @@
-.app-wrapper {
-  font-family: 'Inter', sans-serif;
-  background-color: #f1f5f9;
+.app-container {
+  background-color: #f9f7f5;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 60px 20px;
+  padding: 80px 20px;
+  font-family: 'Inter', sans-serif;
 }
 
-.hero-section {
+.hero-header {
   text-align: center;
-  margin-bottom: 50px;
-}
-
-.hero-section h1 {
-  font-size: 3rem;
-  color: #0f172a; /* كحلي غامق جداً */
-}
-
-/* زر I already have an account في الهيدر فقط */
-.already-account {
-  background: none;
-  border: 1px solid #cbd5e1;
-  padding: 8px 20px;
-  border-radius: 20px;
-  cursor: pointer;
-  color: #64748b;
-  margin-top: 20px;
-  font-weight: 500;
-}
-
-.cards-container {
-  display: flex;
-  gap: 40px;
-  justify-content: center;
-}
-
-/* تكبير الكروت وتحسين الألوان */
-.card {
-  background: white;
-  border-radius: 24px;
-  width: 480px; /* تم تكبير العرض كما طلب */
-  min-height: 600px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.03);
-  overflow: hidden;
   display: flex;
   flex-direction: column;
-  border: 1px solid #e2e8f0;
+  align-items: center;
+  width: 100%;
 }
 
-.card-header {
-  padding: 40px;
-  background-color: #1e293b; /* لون موحد وفخم للكروت */
-  color: white;
+.logo-brand { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  margin-bottom: 25px; 
+}
+
+.logo-icon { width: 35px; height: 35px; }
+.logo-name { font-size: 1.6rem; font-weight: 700; color: #1e293b; }
+
+.network-label {
+  color: #94a3b8;
+  font-size: 0.8rem;
+  letter-spacing: 2.5px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+
+.hero-title {
+  font-family: 'Source Serif 4', serif; 
+  font-size: 4rem; 
+  color: #1e293b;
+  line-height: 1.1;
+  font-weight: 600;
+  margin-bottom: 25px;
+  letter-spacing: -1.5px; 
+}
+
+
+.hero-subtitle {
+  color: #64748b;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0 auto; 
+  text-align: center;
+}
+.selection-card {
+  background: white;
+  border-radius: 28px; 
+  padding: 45px 40px;
+  width: 100%;
+  max-width: 440px;
+  text-align: center;
+  border: 1.5px solid #f1f5f9;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.02);
+}
+
+
+.card-icon-box {
+  background: #f4f7fa; 
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
   display: flex;
   align-items: center;
-  gap: 20px;
+  justify-content: center;
+  margin: 0 auto 25px;
 }
 
-/* تمييز بسيط في لون الأيقونة فقط بدلاً من الهيدر كامل */
-.biz-card .card-icon { color: #818cf8; }
-.pro-card .card-icon { color: #34d399; }
+.step-count { color: #94a3b8; font-size: 0.85rem; display: block; }
+.role-label { color: #64748b; font-size: 0.75rem; font-weight: 700; letter-spacing: 1.5px; margin-top: 5px; display: block; }
 
-.card-icon { font-size: 40px; }
 
-.card-body {
-  padding: 40px;
-  flex-grow: 1;
-  display: flex;
-  flex-direction: column;
+.role-main-title {
+  font-family: 'Source Serif 4', serif;
+  font-size: 2.6rem;
+  color: #1e293b;
+  margin: 15px 0 25px;
+  font-weight: 600;
 }
 
-.feature-list {
+.role-description {
+  color: #64748b;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.check-list {
   list-style: none;
   padding: 0;
-  margin-bottom: auto;
+  text-align: left;
+  margin-bottom: 40px;
 }
 
-.feature-list li {
-  padding: 12px 0;
+.check-list li {
+  font-size: 0.95rem;
   color: #475569;
-  border-bottom: 1px solid #f1f5f9;
-  font-size: 1.1rem;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-.btn-primary {
+.check-mark { color: #3b82f6; font-weight: bold; }
+
+
+.continue-btn {
   width: 100%;
-  padding: 18px;
+  padding: 16px;
   border-radius: 12px;
-  border: none;
-  background-color: #0f172a;
-  color: white;
-  font-weight: 700;
-  font-size: 1.1rem;
+  background: white;
+  border: 1.2px solid #3b82f6;
+  color: #3b82f6;
+  font-weight: 600;
   cursor: pointer;
-  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
 }
 
-.btn-primary:hover {
-  background-color: #334155;
-  transform: translateY(-3px);
+.continue-btn:hover {
+  background: #3b82f6;
+  color: white;
 }
+.cards-wrapper {
+  display: flex;
+  gap: 30px; 
+  justify-content: center;
+  width: 100%;
+  max-width: 1000px;
+  margin-top: 50px;
+}
+
+.selection-card {
+  background: white;
+  border-radius: 28px;
+  padding: 45px 35px;
+  flex: 1;
+  text-align: center;
+  border: 1px solid #f1f5f9;
+  
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.02); 
+  
+  display: flex;
+  flex-direction: column;
+  
+  
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.3s ease; 
+  cursor: pointer;
+  
+  position: relative; 
+  z-index: 1;
+}
+
+
+.selection-card:hover {
+  transform: translateY(-12px) scale(1.05); 
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12); 
+  z-index: 10; 
+  border-color: #e2e8f0; 
+}
+
+.pro-bg { background: #f0f4ff; } 
+.biz-bg { background: #fff1f2; } 
+
+
+.pro-btn {
+  border: 1.2px solid #3b82f6; 
+  color: #3b82f6;              
+  background-color: white;    
+  transition: all 0.3s ease;   
+}
+.pro-btn:hover {
+  background-color: #1b2d52 !important; 
+  border-color: #1b2d52 !important;     
+  color: white !important;              
+}
+
+.biz-btn:hover {
+  background-color: #96192c !important; 
+  border-color: #96192c !important;
+  color: white !important;
+}
+.card-link-wrapper {
+  text-decoration: none; 
+  width: 100%;
+  display: block;
+}
+
+.card-link-wrapper:hover {
+  text-decoration: none;
+} 

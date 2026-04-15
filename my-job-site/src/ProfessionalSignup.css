@@ -1,0 +1,179 @@
+
+.signup-page-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.sidebar-info {
+  flex: 0 0 40%;
+  background-color: #1b2d52;
+  padding: 60px 80px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 80px;
+}
+
+.brand-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.network-tag, .creating-account-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+}
+
+.creating-account-tag {
+  color: #3b82f6;
+  margin-bottom: 30px;
+}
+
+.sidebar-main-title {
+  font-family: 'Source Serif 4', serif;
+  font-size: 3rem;
+  line-height: 1.1;
+  margin-bottom: 40px;
+}
+
+.sidebar-features-list {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-features-list li {
+  margin-bottom: 25px;
+  padding-left: 25px;
+  position: relative;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.sidebar-features-list li::before {
+  content: "•";
+  color: #3b82f6;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.sidebar-footer {
+  position: absolute;
+  bottom: 40px;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.signup-form-section {
+  flex: 1;
+  background-color: #f8f6f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 450px;
+}
+
+.back-link {
+  text-decoration: none;
+  color: #64748b;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 30px;
+}
+
+.role-selector {
+  background: white;
+  padding: 6px;
+  border-radius: 30px;
+  display: flex;
+  margin-bottom: 40px;
+  border: 1px solid #e2e8f0;
+}
+
+.role-selector button {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.active-role {
+  background: #1040a1;
+  color: white;
+}
+
+.inactive-role {
+  background: transparent;
+  color: #94a3b8;
+}
+
+.form-intro h2 {
+  font-family: 'Source Serif 4', serif;
+  font-size: 2.2rem;
+  margin: 10px 0;
+  color: #1e293b;
+}
+
+.step-tag {
+  font-size: 0.7rem;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.input-field {
+  margin-top: 25px;
+}
+
+.input-field label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #475569;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  outline: none;
+}
+
+.submit-btn-pro {
+  width: 100%;
+  padding: 16px;
+  background: #1b2d52;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-top: 30px;
+  cursor: pointer;
+}
+
+.signin-prompt {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 0.9rem;
+  color: #64748b;
+}
